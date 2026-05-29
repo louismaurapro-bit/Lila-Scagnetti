@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guimauve & Co — Contact</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-bar">
+      <a href="index.html" class="nav-logo">Guimauve & Co</a>
+      <button class="nav-burger" id="nav-burger" aria-label="Ouvrir le menu de navigation">☰</button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <input type="search" class="nav-search" placeholder="Rechercher une guimauve…" aria-label="Rechercher dans le site">
+        <a href="boutique.html" class="nav-cta">Commander</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <p class="hero-eyebrow">Contact</p>
+      <h1 class="hero-title">Une question, une envie ? Parlons-en.</h1>
+      <p class="hero-text">Une question, une commande spéciale ou simplement envie d'échanger ? Notre équipe vous répond rapidement, avec autant de soin que pour nos oursons préférés.</p>
+    </section>
+
+    <section class="contact-section">
+      <h2 class="section-title">Écrivez-nous</h2>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-field">
+          <label for="name" class="form-label">Nom complet</label>
+          <input type="text" id="name" name="name" class="form-input" required>
+        </div>
+        <div class="form-field">
+          <label for="email" class="form-label">Adresse email</label>
+          <input type="email" id="email" name="email" class="form-input" required>
+        </div>
+        <div class="form-field">
+          <label for="subject" class="form-label">Sujet</label>
+          <input type="text" id="subject" name="subject" class="form-input">
+        </div>
+        <div class="form-field">
+          <label for="message" class="form-label">Votre message</label>
+          <textarea id="message" name="message" class="form-textarea" rows="8" required></textarea>
+        </div>
+        <button type="submit" class="form-submit">Envoyer le message</button>
+      </form>
+    </section>
+
+    <section class="content-section">
+      <h2 class="section-title">Nous trouver</h2>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/contact-01.jpg" alt="Façade colorée de la boutique parisienne avec sa vitrine illuminée"></div>
+          <div class="card-body">
+            <p class="card-tag">Boutique</p>
+            <h3 class="card-title">Atelier-boutique Paris</h3>
+            <p class="card-text">14 rue des Gourmandises, 75011 Paris. Ouvert du mardi au samedi, de 11h à 19h, dimanches d'événements parfois selon programmation.</p>
+            <p class="card-caption">Façade colorée de la boutique parisienne avec sa vitrine illuminée la nuit.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/contact-02.jpg" alt="Standardiste souriante en train de répondre à un appel client"></div>
+          <div class="card-body">
+            <p class="card-tag">Téléphone</p>
+            <h3 class="card-title">Service client</h3>
+            <p class="card-text">Joignable au 01 23 45 67 89 du lundi au vendredi entre dix heures et dix-huit heures par notre équipe disponible attentive.</p>
+            <p class="card-caption">Standardiste souriante en train de répondre à un appel client dans nos bureaux.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/contact-03.jpg" alt="Écran d'ordinateur affichant la messagerie professionnelle de la maison"></div>
+          <div class="card-body">
+            <p class="card-tag">Email</p>
+            <h3 class="card-title">Écrire par email</h3>
+            <p class="card-text">Pour toute demande spécifique, contactez-nous à hello@guimauve.fr et nous vous répondrons en moyenne sous quarante-huit heures ouvrées maximum.</p>
+            <p class="card-caption">Écran d'ordinateur affichant la messagerie professionnelle de la maison en activité.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <p class="footer-logo">Guimauve & Co</p>
+        <p class="footer-tagline">Maison de guimauve depuis 2014. Fabriqué avec soin, à partager sans modération.</p>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-title">Navigation</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-title">Réseaux</h2>
+        <ul class="footer-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-title">Adresse</h2>
+        <address class="footer-address">
+          14 rue des Gourmandises<br>
+          75011 Paris<br>
+          France<br>
+          hello@guimauve.fr
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Guimauve & Co · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></p>
+    </div>
+  </footer>
+
+  <script src="menu.js"></script>
+</body>
+</html>

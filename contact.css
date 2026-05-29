@@ -1,0 +1,125 @@
+/* contact.css */
+/* ====================================================================
+   Section formulaire de contact
+   Champs en colonne, labels au-dessus, bouton d'envoi en bas.
+   ==================================================================== */
+
+.contact-section {
+  padding: var(--spacing-2xl) var(--spacing-xl);
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  max-width: var(--max-width);
+  margin: 0 auto;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xl);
+  max-width: 720px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.form-label {
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  color: var(--text-primary);
+}
+
+.form-input {
+  font-family: var(--font-body);
+  font-size: 18px;
+  color: var(--text-primary);
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--text-primary);
+  border-radius: 0;
+  padding: var(--spacing-sm) 0;
+  transition: border-color var(--transition-base);
+}
+
+.form-input:focus {
+  outline: none;
+  border-bottom-color: var(--color-accent);
+}
+
+.form-textarea {
+  font-family: var(--font-body);
+  font-size: 18px;
+  color: var(--text-primary);
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--text-primary);
+  border-radius: 0;
+  padding: var(--spacing-sm) 0;
+  resize: vertical;
+  min-height: 140px;
+  transition: border-color var(--transition-base);
+}
+
+.form-textarea:focus {
+  outline: none;
+  border-bottom-color: var(--color-accent);
+}
+
+.form-submit {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  font-family: var(--font-body);
+  font-weight: 500;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  color: var(--text-primary);
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid var(--text-primary);
+  border-radius: 0;
+  padding: var(--spacing-md) 0;
+  cursor: pointer;
+  align-self: flex-start;
+  margin-top: var(--spacing-md);
+  transition: gap var(--transition-base), color var(--transition-base), border-color var(--transition-base);
+}
+
+.form-submit::after {
+  content: '→';
+  transition: transform var(--transition-base);
+}
+
+.form-submit:hover {
+  gap: var(--spacing-lg);
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+.form-submit:hover::after {
+  transform: translateX(6px);
+}
+
+@media (max-width: 1024px) {
+  .contact-section {
+    padding: var(--spacing-xl) var(--spacing-lg);
+  }
+}
+
+@media (max-width: 768px) {
+
+  .contact-section {
+    padding: var(--spacing-xl) var(--spacing-md);
+  }
+
+  .form-submit {
+    align-self: flex-start;
+  }
+}

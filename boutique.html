@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guimauve & Co — Boutique</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="variables.css">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="projects.css">
+  <link rel="stylesheet" href="contact.css">
+  <link rel="stylesheet" href="footer.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav-bar">
+      <a href="index.html" class="nav-logo">Guimauve & Co</a>
+      <button class="nav-burger" id="nav-burger" aria-label="Ouvrir le menu de navigation">☰</button>
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <input type="search" class="nav-search" placeholder="Rechercher une guimauve…" aria-label="Rechercher dans le site">
+        <a href="boutique.html" class="nav-cta">Commander</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <p class="hero-eyebrow">Boutique</p>
+      <h1 class="hero-title">Tous nos oursons, prêts à être croqués.</h1>
+      <p class="hero-text">Explorez notre collection complète d'oursons à la guimauve : classiques fondants, créations audacieuses, éditions limitées et coffrets cadeaux pour toutes les occasions vraiment spéciales.</p>
+    </section>
+
+    <section class="content-section">
+      <h2 class="section-title">Toute la collection</h2>
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-01.jpg" alt="Ourson en guimauve fuchsia parfumé à la framboise sauvage"></div>
+          <div class="card-body">
+            <p class="card-tag">Framboise</p>
+            <h3 class="card-title">Ourson framboise sauvage</h3>
+            <p class="card-text">Ourson framboise sauvage à la texture nuageuse, robe fuchsia éclatante, saveur acidulée intense pour les amateurs de douceurs vraiment audacieuses.</p>
+            <p class="card-price">8 €</p>
+            <p class="card-caption">Ourson framboise sauvage photographié sur fond minéral pour révéler sa couleur intense vibrante.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-02.jpg" alt="Ourson vanille bourbon enrobé d'une coque de chocolat noir brillante"></div>
+          <div class="card-body">
+            <p class="card-tag">Vanille · Chocolat</p>
+            <h3 class="card-title">Ourson vanille bourbon</h3>
+            <p class="card-text">Ourson vanille bourbon enrobé de chocolat noir grand cru, croquant délicat puis cœur fondant aux notes véritablement réconfortantes et chaleureuses.</p>
+            <p class="card-price">10 €</p>
+            <p class="card-caption">Ourson vanille bourbon enrobé chocolat noir, gros plan sur la coque brillante.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-03.jpg" alt="Coffret de douze oursons aux parfums variés disposés en grille"></div>
+          <div class="card-body">
+            <p class="card-tag">Coffret</p>
+            <h3 class="card-title">Coffret découverte douze parfums</h3>
+            <p class="card-text">Coffret découverte de douze oursons aux parfums originaux, idéal pour offrir ou explorer toute notre gamme arty et premium ensemble.</p>
+            <p class="card-price">32 €</p>
+            <p class="card-caption">Coffret découverte de douze oursons disposés en grille pour un effet graphique.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-04.jpg" alt="Ourson menthe glacée enrobé de chocolat blanc à la finition épurée"></div>
+          <div class="card-body">
+            <p class="card-tag">Menthe · Chocolat blanc</p>
+            <h3 class="card-title">Ourson menthe glacée</h3>
+            <p class="card-text">Ourson menthe poivrée glacée enrobé de chocolat blanc, fraîcheur surprenante en bouche, sensation aérienne immédiate et plaisir absolument intense durable.</p>
+            <p class="card-price">9 €</p>
+            <p class="card-caption">Ourson menthe glacée enrobé chocolat blanc, présentation glacée et géométrique épurée minimaliste.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-05.jpg" alt="Ourson yuzu matcha en édition limitée signée par un pâtissier japonais"></div>
+          <div class="card-body">
+            <p class="card-tag">Édition limitée</p>
+            <h3 class="card-title">Ourson yuzu matcha</h3>
+            <p class="card-text">Édition limitée yuzu matcha, fruit d'une collaboration avec un pâtissier japonais, alliance entre acidité vive et amertume verte parfaitement équilibrée.</p>
+            <p class="card-price">14 €</p>
+            <p class="card-caption">Édition limitée yuzu matcha, mise en scène inspirée de l'esthétique japonaise contemporaine.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-06.jpg" alt="Ourson rose et litchi à la couleur poudrée et au parfum floral subtil"></div>
+          <div class="card-body">
+            <p class="card-tag">Rose · Litchi</p>
+            <h3 class="card-title">Ourson rose litchi</h3>
+            <p class="card-text">Ourson rose et litchi, couleur poudrée, parfum floral subtil, texture moelleuse incomparable : l'élégance absolue dans une bouchée délicate et magique.</p>
+            <p class="card-price">9 €</p>
+            <p class="card-caption">Ourson rose et litchi posé sur un drapé pastel rappelant l'univers floral.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-07.jpg" alt="Ourson caramel beurre salé à la robe dorée et au reflet gourmand"></div>
+          <div class="card-body">
+            <p class="card-tag">Caramel</p>
+            <h3 class="card-title">Ourson caramel beurre salé</h3>
+            <p class="card-text">Ourson caramel beurre salé breton, robe ambrée gourmande et douceur enveloppante avec une touche minérale très subtile et étonnamment addictive.</p>
+            <p class="card-price">9 €</p>
+            <p class="card-caption">Ourson caramel beurre salé sur fond doré, jeu de lumières gourmand chaleureux.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-08.jpg" alt="Ourson citron meringué recouvert d'une fine couche de meringue craquante"></div>
+          <div class="card-body">
+            <p class="card-tag">Citron</p>
+            <h3 class="card-title">Ourson citron meringué</h3>
+            <p class="card-text">Ourson citron meringué acidulé, recouvert d'une fine couche de meringue craquante, équilibre joyeux entre douceur et fraîcheur immédiate vraiment ensoleillée.</p>
+            <p class="card-price">10 €</p>
+            <p class="card-caption">Ourson citron meringué posé sur une assiette claire, mise en scène lumineuse estivale.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image-wrapper"><img src="images/produit-09.jpg" alt="Ourson cassis violette confit à la teinte profonde et au parfum floral"></div>
+          <div class="card-body">
+            <p class="card-tag">Cassis · Violette</p>
+            <h3 class="card-title">Ourson cassis violette</h3>
+            <p class="card-text">Ourson cassis violette confit, profondeur fruitée et touche florale élégante, parfait pour les palais qui aiment vraiment les saveurs profondes.</p>
+            <p class="card-price">11 €</p>
+            <p class="card-caption">Ourson cassis violette dans un écrin sombre, ambiance feutrée et délicatement raffinée mystérieuse.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <h2 class="cta-title">Hésite entre plusieurs parfums ?</h2>
+      <p class="cta-text">Notre coffret découverte est fait pour vous : douze oursons, douze surprises sucrées à goûter sans modération.</p>
+      <a href="contact.html" class="cta-button">Demander un conseil</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-column">
+        <p class="footer-logo">Guimauve & Co</p>
+        <p class="footer-tagline">Maison de guimauve depuis 2014. Fabriqué avec soin, à partager sans modération.</p>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-title">Navigation</h2>
+        <ul class="footer-links">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="boutique.html">Boutique</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-title">Réseaux</h2>
+        <ul class="footer-links">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">TikTok</a></li>
+          <li><a href="#">Pinterest</a></li>
+          <li><a href="#">Newsletter</a></li>
+        </ul>
+      </div>
+      <div class="footer-column">
+        <h2 class="footer-title">Adresse</h2>
+        <address class="footer-address">
+          14 rue des Gourmandises<br>
+          75011 Paris<br>
+          France<br>
+          hello@guimauve.fr
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Guimauve & Co · <a href="#">Mentions légales</a> · <a href="#">Politique de confidentialité</a></p>
+    </div>
+  </footer>
+
+  <script src="menu.js"></script>
+</body>
+</html>

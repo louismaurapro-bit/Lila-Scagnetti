@@ -1,0 +1,164 @@
+/* nav.css */
+/* ====================================================================
+   Barre de navigation
+   Logo à gauche, liens et actions à droite. Reste collée en haut
+   pendant le scroll (position sticky). En mobile, les liens sont
+   masqués et un bouton burger les affiche au clic (voir menu.js).
+   ==================================================================== */
+
+.site-header {
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--border-subtle);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) var(--spacing-xl);
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.nav-logo {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+.nav-logo:hover {
+  color: var(--color-accent);
+}
+
+.nav-burger {
+  display: none;
+  background-color: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 26px;
+  cursor: pointer;
+  padding: var(--spacing-sm);
+}
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  flex-wrap: wrap;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-primary);
+  text-decoration: none;
+  padding: var(--spacing-xs) 0;
+  border-bottom: 1px solid transparent;
+  transition: border-color var(--transition-base);
+}
+
+.nav-links a:hover {
+  border-bottom-color: var(--color-accent);
+}
+
+.nav-search {
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--text-primary);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-pill);
+  padding: var(--spacing-sm) var(--spacing-md);
+  min-width: 200px;
+}
+
+.nav-search:focus {
+  outline: none;
+  border-color: var(--color-accent);
+}
+
+.nav-search::placeholder {
+  color: var(--text-secondary);
+}
+
+.nav-cta {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--bg-page);
+  background-color: var(--color-accent);
+  text-decoration: none;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-pill);
+  transition: background-color var(--transition-base), transform var(--transition-base);
+}
+
+.nav-cta:hover {
+  background-color: var(--color-primary);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1024px) {
+  .nav-bar {
+    padding: var(--spacing-md) var(--spacing-lg);
+  }
+  .nav-search {
+    min-width: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  .nav-bar {
+    padding: var(--spacing-md);
+  }
+
+  .nav-burger {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) 0;
+  }
+
+  .nav-menu.open {
+    display: flex;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    width: 100%;
+  }
+
+  .nav-search,
+  .nav-cta {
+    width: 100%;
+    text-align: center;
+  }
+}

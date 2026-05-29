@@ -1,0 +1,42 @@
+/* variables.css */
+/* ====================================================================
+   Fichier des design tokens : c'est ICI que tu modifies l'identité
+   visuelle du site. Change les valeurs après les deux-points,
+   mais ne change pas les noms (--color-primary, etc.).
+   Toutes les autres feuilles de style utilisent ces variables.
+   ==================================================================== */
+
+:root {
+
+  /* Couleurs */
+  --color-primary:    #1A1A1A;
+  --color-accent:     #A8273A;
+  --color-accent-soft: #F0EFEC;
+  --bg-page:          #F5F4F0;
+  --bg-card:          #EBEAE5;
+  --bg-elevated:      #FFFFFF;
+  --text-primary:     #1A1A1A;
+  --text-secondary:   #6B6A65;
+  --text-muted:       #A8A6A0;
+  --border-subtle:    #D9D7D0;
+
+  /* Typographie */
+  --font-heading:   'Poppins', sans-serif;
+  --font-body:      'Inter', sans-serif;
+  --font-size-base: 16px;
+
+  /* Espacements */
+  --spacing-xs:  4px;
+  --spacing-sm:  8px;
+  --spacing-md:  16px;
+  --spacing-lg:  32px;
+  --spacing-xl:  64px;
+  --spacing-2xl: 120px;
+
+  /* Divers */
+  --radius-card:     0px;
+  --radius-pill:     0px;
+  --transition-base: 0.3s ease;
+  --transition-slow: 0.6s ease;
+  --max-width:       1600px;
+}
